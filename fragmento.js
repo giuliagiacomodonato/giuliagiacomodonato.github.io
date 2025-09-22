@@ -6,4 +6,5 @@ class MiComponenteGiuliaTomas extends HTMLElement {
         `;
     }
 }
-customElements.define('mi-componente-giulia-tomas', MiComponenteGiuliaTomas);
+customElements.define("mi-componente-giulia-tomas", MiComponenteGiuliaTomas);
+
